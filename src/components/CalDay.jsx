@@ -31,17 +31,6 @@ export function Legend() {
   )
 }
 
-// Weekly template (Mon → Sun). Phase changes the detail line.
-export const WEEK = {
-  1: ['push', 'Upper A'],
-  2: ['legs', 'Lower A'],
-  3: ['hiit', 'HIIT'],
-  4: ['pull', 'Upper B'],
-  5: ['legs', 'Lower B'],
-  6: ['active', 'Long Walk'],
-  0: ['rest', 'Rest'],
-}
-
 export default function CalDay({ type, num, focus, core }) {
   if (type === 'empty') return <div className="cal-day empty"></div>
 

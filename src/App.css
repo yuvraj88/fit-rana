@@ -629,3 +629,15 @@ body.light .meal-card:hover, body.light .phase:hover { box-shadow: 0 16px 40px r
 @media (prefers-reduced-motion: reduce) {
   .orb, .banner-art, .meal-img-grad::after, .hl, .banner-icon, .marquee-track { animation: none !important; }
 }
+
+/* ── DAILY TRACKER ── */
+.tracker-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+.habit { display: flex; align-items: center; gap: 10px; padding: 10px 8px; border-bottom: 1px solid var(--border); font-size: 13px; cursor: pointer; border-radius: 6px; transition: background .15s; }
+.habit:hover { background: rgba(128,128,128,0.06); }
+.habit input { width: 18px; height: 18px; accent-color: var(--green); flex-shrink: 0; margin-top: 1px; }
+.habit.done > span:last-child { color: var(--green); }
+.habit-icon { width: 22px; text-align: center; }
+.glass { width: 36px; height: 36px; border-radius: 8px; border: 1px solid var(--border); background: transparent; font-size: 16px; cursor: pointer; opacity: .35; transition: all .15s; }
+.glass.full { opacity: 1; background: rgba(71,201,255,0.15); border-color: var(--accent3); }
+.tracker-input { width: 100%; margin-top: 6px; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--border); background: transparent; color: var(--text); font-size: 14px; font-family: inherit; }
+.tracker-input:focus { outline: 2px solid var(--accent); outline-offset: -1px; }

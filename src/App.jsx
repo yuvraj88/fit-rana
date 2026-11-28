@@ -7,6 +7,8 @@ import WaterSchedule from './components/WaterSchedule'
 import WeddingCalendar from './components/WeddingCalendar'
 import WorkoutSplit from './components/WorkoutSplit'
 import BellyFatPlan from './components/BellyFatPlan'
+import DailyTracker from './components/DailyTracker'
+import { startScheduler } from './reminders'
 import CoreRoutine from './components/CoreRoutine'
 import DeskJobRules from './components/DeskJobRules'
 import SaladRecipes from './components/SaladRecipes'
@@ -29,6 +31,9 @@ function App() {
   }, [isDark])
 
   const toggleTheme = () => setIsDark(prev => !prev)
+
+  // Reminder notifications (while the app is open / installed)
+  useEffect(() => startScheduler(), [])
 
   // Scroll progress bar
   useEffect(() => {
@@ -273,6 +278,7 @@ function App() {
         </div>
       </div>
       <div className="container">
+        <section id="today"><DailyTracker /></section>
         <section id="roadmap"><Roadmap /></section>
         <section id="workout"><WorkoutSplit /></section>
         <section id="calendar"><WeddingCalendar /></section>
