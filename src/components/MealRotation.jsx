@@ -271,7 +271,7 @@ export default function MealRotation() {
           <div style={{fontSize:'12px',color:'var(--text)'}}>🚫 <strong>No roti/rice at dinner</strong> — every night is low-carb to trigger overnight fat oxidation</div>
           <div style={{fontSize:'12px',color:'var(--text)'}}>🥛 <strong>Paneer at every meal</strong> — keeps you full, prevents muscle loss during deficit</div>
           <div style={{fontSize:'12px',color:'var(--text)'}}>🔁 <strong>Repeat every 2 days</strong> — less grocery shopping, easier to stay consistent</div>
-          <div style={{fontSize:'12px',color:'var(--text)'}}>💊 <strong>Add whey protein shake</strong> — tops meals to your 132g daily protein target</div>
+          <div style={{fontSize:'12px',color:'var(--text)'}}>💊 <strong>Add whey protein shake</strong> — tops meals to your 148g daily protein target</div>
           <div style={{fontSize:'12px',color:'var(--text)'}}>🥗 <strong>Salad with every lunch</strong> — rotate the 4 salad recipes to add fibre + micronutrients</div>
           <div style={{fontSize:'12px',color:'var(--text)'}}>⏰ <strong>Eat dinner before 8 PM</strong> — late eating stores fat, especially at 37</div>
         </div>
