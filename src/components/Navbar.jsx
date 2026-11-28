@@ -1,5 +1,7 @@
 export default function Navbar({ isDark, toggleTheme }) {
   const links = [
+    { href: '#today', label: '✅ Today' },
+    { href: '#reminders', label: '🔔 Reminders' },
     { href: '#roadmap', label: 'Roadmap' },
     { href: '#workout', label: 'Workout' },
     { href: '#calendar', label: 'Calendar' },

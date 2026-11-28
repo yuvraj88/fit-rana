@@ -1,47 +1,5 @@
-import CalDay, { LABELS, Legend, WEEK } from './CalDay'
-
-const START = new Date(2026, 10, 30) // Mon Nov 30 2026 — Day 1
-
-function phaseOf(d) {
-  if (d < new Date(2026, 11, 7)) return 'reentry'
-  if (d < new Date(2026, 11, 28)) return 'build'
-  if (d < new Date(2027, 0, 25)) return 'shred'
-  return 'peak'
-}
-
-const DETAIL = {
-  reentry: { 1: '2 sets · 70%', 2: '2 sets · 70%', 3: 'Incline Walk 30m', 4: '2 sets · 70%', 5: '2 sets · 70%', 6: '45 min · easy' },
-  build:   { 1: '3 sets + Core', 2: '3 sets', 3: 'HIIT 15m + Core', 4: '3 sets', 5: '3 sets + Core', 6: '60 min walk' },
-  shred:   { 1: '4 sets + Core', 2: '4 sets + finisher', 3: 'HIIT 25m + Core', 4: '4 sets + finisher', 5: '4 sets + Core', 6: 'Walk-jog 5K' },
-}
-
-// Wedding week: drop volume, keep the pump, stay fresh
-const PEAK = {
-  25: ['upper', 'Full Body', '3 sets · pump'],
-  26: ['active', 'Walk 45m', '+ Core'],
-  27: ['upper', 'Upper Pump', 'last hard-ish'],
-  28: ['active', 'Walk 30m', 'light'],
-  29: ['taper', 'Pushups', '3 × 15 · AM'],
-  30: ['race', '💍 Wedding', 'enjoy it!'],
-  31: ['race', '💍 Wedding', 'enjoy it!'],
-}
-
-const SPECIAL = {
-  '2026-11-30': ['push', 'DAY 1 · Upper A', '2 sets · 70%'],
-  '2026-12-20': ['race', '👔 Fit Check 1', 'try black suit'],
-  '2027-1-10':  ['race', '👔 Fit Check 2', 'photo + waist'],
-  '2027-1-24':  ['race', '👔 Fit Check 3', 'final fitting'],
-}
-
-function dayCell(d) {
-  const special = SPECIAL[`${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`]
-  if (special) return special
-  const phase = phaseOf(d)
-  if (phase === 'peak') return PEAK[d.getDate()]
-  const dow = d.getDay()
-  const [type, focus] = WEEK[dow]
-  return [type, focus, dow === 0 ? '' : DETAIL[phase][dow]]
-}
+import CalDay, { LABELS, Legend } from './CalDay'
+import { START, dayCell } from '../plan'
 
 function Month({ year, month, title, banner, footer, leadIn }) {
   const first = new Date(year, month, 1)
