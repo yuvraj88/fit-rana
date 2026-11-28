@@ -37,7 +37,7 @@ export default function Supplements() {
               <li>1 scoop (25–30g protein) post-workout</li>
               <li>Choose isolate over concentrate — less bloating</li>
               <li>Mix in water, not milk — saves 80 kcal</li>
-              <li>Skip on days you hit 132g protein from food</li>
+              <li>Skip on days you hit 148g protein from food</li>
               <li>Best brands: Optimum Nutrition, MuscleBlaze Biozyme</li>
             </ul>
           </div>

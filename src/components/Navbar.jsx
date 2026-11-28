@@ -1,22 +1,23 @@
 export default function Navbar({ isDark, toggleTheme }) {
   const links = [
     { href: '#roadmap', label: 'Roadmap' },
-    { href: '#meals', label: 'Meals' },
-    { href: '#water', label: 'Water' },
+    { href: '#workout', label: 'Workout' },
     { href: '#calendar', label: 'Calendar' },
     { href: '#core', label: 'Core' },
+    { href: '#meals', label: 'Meals' },
+    { href: '#belly', label: '🎯 Belly Fat' },
+    { href: '#tracker', label: 'Tracker' },
+    { href: '#water', label: 'Water' },
     { href: '#rules', label: 'Rules' },
     { href: '#salads', label: 'Salads' },
     { href: '#rotation', label: 'Rotation' },
     { href: '#drinks', label: 'Drinks' },
     { href: '#supplements', label: 'Supps' },
-    { href: '#tracker', label: 'Tracker' },
     { href: '#grocery', label: 'Grocery' },
     { href: '#sleep', label: 'Sleep' },
     { href: '#mindset', label: 'Mindset' },
     { href: '#faq', label: 'FAQ' },
     { href: '#relaxation', label: 'Relax' },
-    { href: '#marathon', label: '🏁 5KM Race' },
   ]
 
   return (

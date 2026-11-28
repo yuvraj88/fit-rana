@@ -4,9 +4,9 @@ import Hero from './components/Hero'
 import Roadmap from './components/Roadmap'
 import MealPlan from './components/MealPlan'
 import WaterSchedule from './components/WaterSchedule'
-import JuneCalendar from './components/JuneCalendar'
-import JulyCalendar from './components/JulyCalendar'
-import AugustCalendar from './components/AugustCalendar'
+import WeddingCalendar from './components/WeddingCalendar'
+import WorkoutSplit from './components/WorkoutSplit'
+import BellyFatPlan from './components/BellyFatPlan'
 import CoreRoutine from './components/CoreRoutine'
 import DeskJobRules from './components/DeskJobRules'
 import SaladRecipes from './components/SaladRecipes'
@@ -19,7 +19,6 @@ import SleepRecovery from './components/SleepRecovery'
 import Mindset from './components/Mindset'
 import FAQ from './components/FAQ'
 import Relaxation from './components/Relaxation'
-import Marathon5K from './components/Marathon5K'
 import Footer from './components/Footer'
 
 function App() {
@@ -265,36 +264,33 @@ function App() {
       <section id="hero"><Hero /></section>
       <div className="marquee">
         <div className="marquee-track">
-          <span>NO EXCUSES ✦</span><span>90 DAYS ✦</span><span>−6 KG ✦</span>
-          <span>VISIBLE ABS ✦</span><span>132G PROTEIN ✦</span><span>3.8L WATER ✦</span>
-          <span>SLEEP 8 HRS ✦</span><span>SHOW UP DAILY ✦</span>
-          <span>NO EXCUSES ✦</span><span>90 DAYS ✦</span><span>−6 KG ✦</span>
-          <span>VISIBLE ABS ✦</span><span>132G PROTEIN ✦</span><span>3.8L WATER ✦</span>
-          <span>SLEEP 8 HRS ✦</span><span>SHOW UP DAILY ✦</span>
+          <span>WEDDING READY ✦</span><span>9 WEEKS ✦</span><span>−5 KG ✦</span>
+          <span>LOSE THE BELLY ✦</span><span>148G PROTEIN ✦</span><span>10K STEPS ✦</span>
+          <span>NO SUGAR ✦</span><span>FIT THE SUIT ✦</span>
+          <span>WEDDING READY ✦</span><span>9 WEEKS ✦</span><span>−5 KG ✦</span>
+          <span>LOSE THE BELLY ✦</span><span>148G PROTEIN ✦</span><span>10K STEPS ✦</span>
+          <span>NO SUGAR ✦</span><span>FIT THE SUIT ✦</span>
         </div>
       </div>
       <div className="container">
         <section id="roadmap"><Roadmap /></section>
-        <section id="meals"><MealPlan /></section>
-        <section id="water"><WaterSchedule /></section>
-        <section id="calendar">
-          <JuneCalendar />
-          <JulyCalendar />
-          <AugustCalendar />
-        </section>
+        <section id="workout"><WorkoutSplit /></section>
+        <section id="calendar"><WeddingCalendar /></section>
         <section id="core"><CoreRoutine /></section>
+        <section id="meals"><MealPlan /></section>
+        <section id="belly"><BellyFatPlan /></section>
+        <section id="tracker"><ProgressTracker /></section>
+        <section id="water"><WaterSchedule /></section>
         <section id="rules"><DeskJobRules /></section>
         <section id="salads"><SaladRecipes /></section>
         <section id="rotation"><MealRotation /></section>
         <section id="drinks"><Drinks /></section>
         <section id="supplements"><Supplements /></section>
-        <section id="tracker"><ProgressTracker /></section>
         <section id="grocery"><GroceryList /></section>
         <section id="sleep"><SleepRecovery /></section>
         <section id="mindset"><Mindset /></section>
         <section id="faq"><FAQ /></section>
         <section id="relaxation"><Relaxation /></section>
-        <section id="marathon"><Marathon5K /></section>
       </div>
       <Footer />
     </>

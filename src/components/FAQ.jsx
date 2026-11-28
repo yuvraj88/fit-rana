@@ -41,9 +41,9 @@ export default function FAQ() {
         </details>
 
         <details style={{background:'var(--card)',border:'1px solid var(--border)',borderRadius:'10px',padding:'16px',cursor:'pointer'}}>
-          <summary style={{fontWeight:'600',fontSize:'14px',listStyle:'none',display:'flex',justifyContent:'space-between',alignItems:'center'}}>When will I actually see my abs? <span style={{color:'var(--accent)',fontFamily:"'Bebas Neue',sans-serif",fontSize:'18px'}}>+</span></summary>
+          <summary style={{fontWeight:'600',fontSize:'14px',listStyle:'none',display:'flex',justifyContent:'space-between',alignItems:'center'}}>Will I have abs by the wedding? <span style={{color:'var(--accent)',fontFamily:"'Bebas Neue',sans-serif",fontSize:'18px'}}>+</span></summary>
           <div style={{marginTop:'12px',fontSize:'13px',color:'var(--muted)',lineHeight:'1.7'}}>
-            Abs become visible at roughly 12–14% body fat for men. At 80kg, you likely carry 18–22% body fat. Losing 6kg of fat should get you to 14–16%, which means upper abs visible and clear V-taper by September 1st. Lower abs take longest — that's where cortisol stores fat last. This is why sleep, stress management, and consistency through August are critical.
+            Abs become visible at roughly 12–14% body fat for men. At 82kg and 5′9″ you're likely around 22–25% right now. This 9-week plan targets ~5kg of fat, which won't give a six-pack by the wedding but will give a visibly flatter stomach, a smaller waist and a suit that buttons cleanly. Lower belly fat is the last to go, so sleep, low stress and consistency through January matter most. Keep going after the wedding and the abs come next.
           </div>
         </details>
       </div>
